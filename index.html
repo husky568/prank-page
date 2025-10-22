@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>free i phone 17 pro Max</title>
+
+<!-- Open Graph (used by WhatsApp / Facebook link previews) -->
+<meta property="og:title" content="free i phone 17 pro Max" />
+<meta property="og:description" content="Claim your free iPhone 17 Pro Max demo — just open to see a fun surprise!" />
+<meta property="og:image" content="https://example.com/preview.png" />
+<meta property="og:type" content="website" />
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="free i phone 17 pro Max" />
+<meta name="twitter:description" content="Claim your free iPhone 17 Pro Max demo — just open to see a fun surprise!" />
+<meta name="twitter:image" content="https://example.com/preview.png" />
+
+<style>
+  :root{--bg-dark:#050006;--neon-pink:#ff2ea6;--soft-pink:#ffe1f0;--mono:ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", "Courier New", monospace}
+  html,body{height:100%;margin:0}
+  body{background:var(--bg-dark);color:var(--neon-pink);font-family:var(--mono);display:flex;align-items:center;justify-content:center;padding:20px;transition:background .6s ease}
+  .frame{width:100%;max-width:980px;text-align:center;padding:28px;border-radius:12px;box-sizing:border-box}
+  .title{font-size:clamp(20px,4.8vw,46px);line-height:1;margin:0 0 10px;letter-spacing:1px;text-transform:uppercase;font-weight:900;text-shadow:0 0 8px rgba(255,46,166,.18);display:inline-block;padding:6px 14px;border-radius:8px}
+  @keyframes neonPulse{0%{text-shadow:0 0 6px rgba(255,46,166,.25)}50%{text-shadow:0 0 18px rgba(255,46,166,.5)}100%{text-shadow:0 0 6px rgba(255,46,166,.25)}}
+  .title.animate{animation:neonPulse 1.2s infinite ease-in-out}
+  .sub{margin:6px 0 18px;color:rgba(255,255,255,.85)}
+  .count{font-weight:900;color:var(--neon-pink);font-size:clamp(34px,8vw,96px);padding:6px 12px;border-radius:10px;background:rgba(255,46,166,.04);border:1px solid rgba(255,46,166,.08)}
+  #tips{display:none;background:var(--soft-pink);color:#111;padding:18px;border-radius:12px;text-align:left}
+</style>
+</head>
+<body>
+  <div class="frame">
+    <div id="alert">
+      <div class="title animate">!!! SYSTEM ALERT: UNAUTHORIZED ACCESS DETECTED !!!</div>
+      <div class="sub">Scanning system files... please wait</div>
+      <div style="margin-top:8px"><span class="count" id="count">11</span> seconds</div>
+    </div>
+
+    <div id="tips" style="margin-top:18px;">
+      <h2>😄 Just Kidding — Safe Demo!</h2>
+      <p>No files were touched. This is a harmless demo to show how a fake "hack" looks.</p>
+    </div>
+  </div>
+
+<script>
+let t=11, countEl=document.getElementById('count');
+const iv=setInterval(()=>{ if(t<=0){ clearInterval(iv); document.getElementById('alert').style.display='none'; document.body.style.background='#ffe1f0'; document.getElementById('tips').style.display='block'; } else { countEl.textContent=t; t--; } },1000);
+</script>
+</body>
+</html>
